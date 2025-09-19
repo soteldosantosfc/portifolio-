@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Gustavo Wisniewski</title>
+  <style>
+    /* ======== Reset Básico ======== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0d1117;
+      color: #f0f6fc;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #161b22;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #30363d;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      color: #58a6ff;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #c9d1d9;
+      margin: 0 15px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #58a6ff;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      color: #58a6ff;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .sobre p {
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #161b22;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.4);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #58a6ff;
+    }
+
+    footer {
+      background: #161b22;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      border-top: 2px solid #30363d;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gustavo Wisniewski</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre" class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Meu nome é  Gustavo Wisniewski,tenho formação em curso de modelagem 3D, principalmente na plataforma Tinkercad
+       Busco sempre aprender novas ferramentas e criar projetos criativos que 
+       possam impactar positivamente as pessoas, por exemplo crio chaveiros personalidados e bonecos, posso desenvolver qualquer objeto personalizado de acordo com o perfil da pessoa </p>
+  </section>
+
+  <section id="projetos">
+    <h2>Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <h3>Projeto 1</h3>
+        <p>Lançamento de um foguete do Elon Musk https://l1nq.com/FogueteElonMusk</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 2</h3>
+        <p>Projeto de chaveiro simples para demonstração https://sl1nk.com/chaveirosimples</p>
+      </div>
+      <div class="card">
+        <h3>Projeto 3</h3>
+        <p> projeto de um boneco maluco https://l1nq.com/bonecomalucotinkercad</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p style="text-align: center;">Entre em contato pelo e-mail: 
+      <a href="mailto:guswisni@gmail.com" style="color:#58a6ff;">
+        guswisni@gmail.com
+      </a>
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - Portfólio de Gustavo Wisniewski</p>
+  </footer>
+</body>
+</html>
